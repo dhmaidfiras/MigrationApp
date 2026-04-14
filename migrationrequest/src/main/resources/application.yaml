@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: job-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/migration_db
+    username: postgres
+    password: fyras023
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  scheduling:
+    enabled: true
