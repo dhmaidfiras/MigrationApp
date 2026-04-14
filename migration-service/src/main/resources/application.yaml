@@ -1,0 +1,24 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: migration-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/migration_db
+    username: postgres
+    password: fyras023
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+vmware:
+  username: administrator@vsphere.local
+  password: Sysadmin23#
+  hosts:
+    vcenter: 192.168.2.241
+  ignore-ssl: true
+  host: 192.168.2.241
+
+migration:
+  local-path: /migrations
